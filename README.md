@@ -1,13 +1,16 @@
-# OliverHudson Recruitment — Version 3
+# OliverHudson Recruitment — Version 3.1
 
-GitHub Pages-ready website package.
+GitHub Pages-ready website for https://oliverhudsonrecruitment.ca.
 
-## Contact details
-- Phone: 403-928-0522
-- Email: chad@oliverhudsonrecruitment.ca
-- Website: https://oliverhudsonrecruitment.ca
+## Required folder structure
 
-## Publish
-Upload every file and folder in this package to the root of the GitHub repository used by GitHub Pages. Keep the `assets` folder intact. GitHub Pages will update automatically.
+- `assets/css/styles.css`
+- `assets/js/script.js`
+- `assets/images/` for logo, favicon and social card
+- `assets/resources/` for downloadable resources
 
-Google Analytics measurement ID: G-6CMFX0GDWJ
+Upload the **contents** of this package to the root of the GitHub Pages repository, preserving all folders.
+
+Contact information:
+- 403-928-0522
+- chad@oliverhudsonrecruitment.ca
